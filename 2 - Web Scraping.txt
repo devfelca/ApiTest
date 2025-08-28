@@ -1,0 +1,23 @@
+Temos que analisar o cenário para aplicar corretamente o Web Scraping: 
+
+Ferramentas que considero:
+
+HttpTracker – Baixa o site inteiro -> Caso o site tenha travas no script, então teremos que analisar e aplicar contra-medidas.
+
+Selenium – Interação do driver -> É o que mais uso no dia a dia, geralmente para testar front-end e webscraping.
+
+BeautifulSoup + Requests – Parsing de HTML → Tenho algumas ressalvas, pois pode ficar bastante lento dependendo do tamanho do scraping.
+
+Playwright – Moderna e rápida -> Gosto de usar para fazer scraping de páginas mais simples.
+
+webdriver-manager – Gestão de drivers -> Útil caso queira combinar ferramentas, mas pode complicar o entendimento geral do projeto.
+
+Pandas (DataFrame) – Para salvar os dados coletados em parquet/csv.
+
+Para esse cenário, eu usaria o Playwright. Como o site não tem proteções de inserção ou travas, ele consegue navegar bem pelas abas e extrair os dados. Em segundo, organizaria os dados em um CSV, para visualizar melhor os formatos capturados e as conversões necessárias. Depois de entender a estrutura dos dados, renderizaria em parquet.
+
+Em muitos cenários, não teremos acesso a uma API para coletar os dados, então um scraping bem feito ajuda bastante.
+
+Ultimamente, tenho estudado bastante ferramentas usadas por desenvolvedores indianos. Eles costumam fazer scraping em sites do mundo todo e depois entram em contato com os donos das páginas, mostrando possíveis melhorias, falhas e erros do projeto e assim oferecem soluções e orçamentos para esses possíveis clientes.
+
+Percebi que isso vem de um web scraping massivo, que suspeito ser gerenciado por várias IAs. É um tema que venho estudando e tentando replicar em alguns testes, mas com processamento de máquina limitado fica bem difícil alcançar essa capacidade indiana.
